@@ -172,7 +172,7 @@
    {
     "title": "Net Lending to Individuals m/m",
     "country": "GBP",
-    "date": "2026-11-30T04:30:00-05:00",
+    "date": "2026-11-30T04:32:00-05:00",
     "impact": "Low",
     "forecast": "5.6B",
     "previous": "5.8B"
@@ -858,7 +858,6 @@
     "previous": ""
    }
   ],
-  "fetched_at": "2026-11-30T07:38:57+00:00",
-  "failed_since": "2026-11-30T07:39:57+00:00"
+  "fetched_at": "2026-11-30T17:24:16+00:00"
  }
 }
