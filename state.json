@@ -698,14 +698,6 @@
     "previous": "2.5%"
    },
    {
-    "title": "French 10-y Bond Auction",
-    "country": "EUR",
-    "date": "2026-12-03T05:18:00-05:00",
-    "impact": "Low",
-    "forecast": "",
-    "previous": ""
-   },
-   {
     "title": "Challenger Job Cuts y/y",
     "country": "USD",
     "date": "2026-12-03T05:30:00-05:00",
@@ -866,6 +858,6 @@
     "previous": "4.3%"
    }
   ],
-  "fetched_at": "2026-12-02T22:29:24+00:00"
+  "fetched_at": "2026-12-04T00:33:51+00:00"
  }
 }
