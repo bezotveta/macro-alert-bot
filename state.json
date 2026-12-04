@@ -1,6 +1,15 @@
 {
- "sent": {},
- "digest": "2026-12-01",
+ "sent": {
+  "USD|Non-Farm Employment Change|2026-12-04T13:30": [
+   "pre30",
+   "pre5"
+  ],
+  "USD|Unemployment Rate|2026-12-04T13:30": [
+   "pre30",
+   "pre5"
+  ]
+ },
+ "digest": "2026-12-04",
  "weekly": "2026-W48",
  "tg_offset": 576148957,
  "prefs": {
@@ -858,6 +867,6 @@
     "previous": "4.3%"
    }
   ],
-  "fetched_at": "2026-12-04T00:33:51+00:00"
+  "fetched_at": "2026-12-04T15:34:10+00:00"
  }
 }
