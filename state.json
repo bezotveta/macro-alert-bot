@@ -7,6 +7,15 @@
   "USD|Unemployment Rate|2026-12-04T13:30": [
    "pre30",
    "pre5"
+  ],
+  "USD|Federal Funds Rate|2026-12-09T19:00": [
+   "pre30"
+  ],
+  "USD|FOMC Economic Projections|2026-12-09T19:00": [
+   "pre30"
+  ],
+  "USD|FOMC Statement|2026-12-09T19:00": [
+   "pre30"
   ]
  },
  "digest": "2026-12-08",
@@ -487,7 +496,7 @@
     "country": "USD",
     "date": "2026-12-09T10:00:00-05:00",
     "impact": "Low",
-    "forecast": "3.65B",
+    "forecast": "3.65M",
     "previous": "3.75M"
    },
    {
@@ -859,7 +868,6 @@
     "previous": ""
    }
   ],
-  "fetched_at": "2026-12-09T06:23:55+00:00",
-  "failed_since": "2026-12-09T06:24:56+00:00"
+  "fetched_at": "2026-12-09T18:36:05+00:00"
  }
 }
