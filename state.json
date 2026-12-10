@@ -18,7 +18,7 @@
    "pre30"
   ]
  },
- "digest": "2026-12-08",
+ "digest": "2026-12-10",
  "weekly": "2026-W49",
  "tg_offset": 576148957,
  "prefs": {
@@ -628,22 +628,6 @@
     "previous": ""
    },
    {
-    "title": "M2 Money Supply y/y",
-    "country": "CNY",
-    "date": "2026-12-10T04:03:00-05:00",
-    "impact": "Low",
-    "forecast": "7.1%",
-    "previous": "7.1%"
-   },
-   {
-    "title": "New Loans",
-    "country": "CNY",
-    "date": "2026-12-10T04:03:00-05:00",
-    "impact": "Low",
-    "forecast": "220B",
-    "previous": "-100B"
-   },
-   {
     "title": "Eurogroup Meetings",
     "country": "EUR",
     "date": "2026-12-10T05:15:00-05:00",
@@ -796,6 +780,22 @@
     "previous": "1.2%"
    },
    {
+    "title": "M2 Money Supply y/y",
+    "country": "CNY",
+    "date": "2026-12-11T04:03:00-05:00",
+    "impact": "Low",
+    "forecast": "7.1%",
+    "previous": "7.1%"
+   },
+   {
+    "title": "New Loans",
+    "country": "CNY",
+    "date": "2026-12-11T04:03:00-05:00",
+    "impact": "Low",
+    "forecast": "220B",
+    "previous": "-100B"
+   },
+   {
     "title": "Consumer Inflation Expectations",
     "country": "GBP",
     "date": "2026-12-11T04:30:00-05:00",
@@ -868,6 +868,6 @@
     "previous": ""
    }
   ],
-  "fetched_at": "2026-12-09T18:36:05+00:00"
+  "fetched_at": "2026-12-10T09:58:35+00:00"
  }
 }
