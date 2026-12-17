@@ -25,6 +25,10 @@
   ],
   "GBP|Official Bank Rate|2026-12-17T12:00": [
    "pre30"
+  ],
+  "EUR|ECB Press Conference|2026-12-17T13:45": [
+   "pre30",
+   "pre5"
   ]
  },
  "digest": "2026-12-17",
@@ -837,14 +841,6 @@
     "previous": "0.3%"
    },
    {
-    "title": "NHPI m/m",
-    "country": "CAD",
-    "date": "2026-12-17T08:30:00-05:00",
-    "impact": "Low",
-    "forecast": "-0.1%",
-    "previous": "-0.2%"
-   },
-   {
     "title": "RMPI m/m",
     "country": "CAD",
     "date": "2026-12-17T08:30:00-05:00",
@@ -1093,7 +1089,6 @@
     "previous": "-0.3%"
    }
   ],
-  "fetched_at": "2026-12-17T11:40:15+00:00",
-  "failed_since": "2026-12-17T11:41:16+00:00"
+  "fetched_at": "2026-12-17T19:00:47+00:00"
  }
 }
