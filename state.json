@@ -29,6 +29,18 @@
   "EUR|ECB Press Conference|2026-12-17T13:45": [
    "pre30",
    "pre5"
+  ],
+  "JPY|BOJ Policy Rate|2026-12-18T03:30": [
+   "pre30",
+   "pre5"
+  ],
+  "JPY|Monetary Policy Statement|2026-12-18T03:30": [
+   "pre30",
+   "pre5"
+  ],
+  "JPY|BOJ Press Conference|2026-12-18T06:30": [
+   "pre30",
+   "pre5"
   ]
  },
  "digest": "2026-12-17",
@@ -963,7 +975,7 @@
    {
     "title": "BOJ Policy Rate",
     "country": "JPY",
-    "date": "2026-12-17T22:30:00-05:00",
+    "date": "2026-12-17T21:53:00-05:00",
     "impact": "High",
     "forecast": "<1.50%",
     "previous": "<1.25%"
@@ -971,7 +983,7 @@
    {
     "title": "Monetary Policy Statement",
     "country": "JPY",
-    "date": "2026-12-17T22:30:00-05:00",
+    "date": "2026-12-17T21:53:00-05:00",
     "impact": "High",
     "forecast": "",
     "previous": ""
@@ -1089,6 +1101,6 @@
     "previous": "-0.3%"
    }
   ],
-  "fetched_at": "2026-12-17T19:00:47+00:00"
+  "fetched_at": "2026-12-18T06:30:55+00:00"
  }
 }
