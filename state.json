@@ -1,13 +1,5 @@
 {
  "sent": {
-  "USD|Non-Farm Employment Change|2026-12-04T13:30": [
-   "pre30",
-   "pre5"
-  ],
-  "USD|Unemployment Rate|2026-12-04T13:30": [
-   "pre30",
-   "pre5"
-  ],
   "USD|Federal Funds Rate|2026-12-09T19:00": [
    "pre30"
   ],
@@ -1101,6 +1093,6 @@
     "previous": "-0.3%"
    }
   ],
-  "fetched_at": "2026-12-18T17:57:27+00:00"
+  "fetched_at": "2026-12-19T05:26:17+00:00"
  }
 }
