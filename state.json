@@ -33,6 +33,10 @@
   "JPY|BOJ Press Conference|2026-12-18T06:30": [
    "pre30",
    "pre5"
+  ],
+  "USD|Core PCE Price Index m/m|2026-12-23T13:30": [
+   "pre30",
+   "pre5"
   ]
  },
  "digest": "2026-12-23",
@@ -285,6 +289,14 @@
     "previous": "0.3%"
    },
    {
+    "title": "Unemployment Claims",
+    "country": "USD",
+    "date": "2026-12-23T08:30:00-05:00",
+    "impact": "Low",
+    "forecast": "190K",
+    "previous": "181K"
+   },
+   {
     "title": "New Home Sales",
     "country": "USD",
     "date": "2026-12-23T10:00:00-05:00",
@@ -347,14 +359,6 @@
     "impact": "Holiday",
     "forecast": "",
     "previous": ""
-   },
-   {
-    "title": "Unemployment Claims",
-    "country": "USD",
-    "date": "2026-12-24T08:30:00-05:00",
-    "impact": "Low",
-    "forecast": "190K",
-    "previous": "181K"
    },
    {
     "title": "Bank Holiday",
@@ -453,6 +457,6 @@
     "previous": ""
    }
   ],
-  "fetched_at": "2026-12-23T10:03:27+00:00"
+  "fetched_at": "2026-12-23T15:54:04+00:00"
  }
 }
