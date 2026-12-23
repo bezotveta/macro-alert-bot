@@ -35,7 +35,7 @@
    "pre5"
   ]
  },
- "digest": "2026-12-22",
+ "digest": "2026-12-23",
  "weekly": "2026-W51",
  "tg_offset": 576148957,
  "prefs": {
@@ -213,14 +213,6 @@
     "previous": "1.8%"
    },
    {
-    "title": "Foreign Direct Investment ytd/y",
-    "country": "CNY",
-    "date": "2026-12-23T02:02:00-05:00",
-    "impact": "Low",
-    "forecast": "",
-    "previous": "-2.4%"
-   },
-   {
     "title": "UBS Economic Expectations",
     "country": "CHF",
     "date": "2026-12-23T04:00:00-05:00",
@@ -341,6 +333,14 @@
     "previous": ""
    },
    {
+    "title": "Foreign Direct Investment ytd/y",
+    "country": "CNY",
+    "date": "2026-12-24T02:02:00-05:00",
+    "impact": "Low",
+    "forecast": "",
+    "previous": "-2.4%"
+   },
+   {
     "title": "German Bank Holiday",
     "country": "EUR",
     "date": "2026-12-24T02:02:00-05:00",
@@ -453,6 +453,6 @@
     "previous": ""
    }
   ],
-  "fetched_at": "2026-12-22T22:33:40+00:00"
+  "fetched_at": "2026-12-23T10:03:27+00:00"
  }
 }
