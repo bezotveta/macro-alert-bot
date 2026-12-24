@@ -1,14 +1,5 @@
 {
  "sent": {
-  "USD|Federal Funds Rate|2026-12-09T19:00": [
-   "pre30"
-  ],
-  "USD|FOMC Economic Projections|2026-12-09T19:00": [
-   "pre30"
-  ],
-  "USD|FOMC Statement|2026-12-09T19:00": [
-   "pre30"
-  ],
   "GBP|Monetary Policy Summary|2026-12-17T12:00": [
    "pre30"
   ],
@@ -39,7 +30,7 @@
    "pre5"
   ]
  },
- "digest": "2026-12-23",
+ "digest": "2026-12-24",
  "weekly": "2026-W51",
  "tg_offset": 576148957,
  "prefs": {
@@ -339,18 +330,10 @@
    {
     "title": "BOJ Gov Ueda Speaks",
     "country": "JPY",
-    "date": "2026-12-23T20:05:00-05:00",
+    "date": "2026-12-23T22:44:00-05:00",
     "impact": "High",
     "forecast": "",
     "previous": ""
-   },
-   {
-    "title": "Foreign Direct Investment ytd/y",
-    "country": "CNY",
-    "date": "2026-12-24T02:02:00-05:00",
-    "impact": "Low",
-    "forecast": "",
-    "previous": "-2.4%"
    },
    {
     "title": "German Bank Holiday",
@@ -417,6 +400,14 @@
     "previous": ""
    },
    {
+    "title": "Foreign Direct Investment ytd/y",
+    "country": "CNY",
+    "date": "2026-12-25T02:02:00-05:00",
+    "impact": "Low",
+    "forecast": "",
+    "previous": "-2.4%"
+   },
+   {
     "title": "German Bank Holiday",
     "country": "EUR",
     "date": "2026-12-25T02:02:00-05:00",
@@ -457,6 +448,6 @@
     "previous": ""
    }
   ],
-  "fetched_at": "2026-12-23T23:07:03+00:00"
+  "fetched_at": "2026-12-24T10:37:44+00:00"
  }
 }
