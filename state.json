@@ -30,7 +30,7 @@
    "pre5"
   ]
  },
- "digest": "2026-12-24",
+ "digest": "2026-12-25",
  "weekly": "2026-W51",
  "tg_offset": 576148957,
  "prefs": {
@@ -400,14 +400,6 @@
     "previous": ""
    },
    {
-    "title": "Foreign Direct Investment ytd/y",
-    "country": "CNY",
-    "date": "2026-12-25T02:02:00-05:00",
-    "impact": "Low",
-    "forecast": "",
-    "previous": "-2.4%"
-   },
-   {
     "title": "German Bank Holiday",
     "country": "EUR",
     "date": "2026-12-25T02:02:00-05:00",
@@ -432,6 +424,14 @@
     "previous": ""
    },
    {
+    "title": "Foreign Direct Investment ytd/y",
+    "country": "CNY",
+    "date": "2026-12-25T04:00:00-05:00",
+    "impact": "Low",
+    "forecast": "",
+    "previous": "-2.4%"
+   },
+   {
     "title": "Bank Holiday",
     "country": "CAD",
     "date": "2026-12-25T08:00:00-05:00",
@@ -448,6 +448,6 @@
     "previous": ""
    }
   ],
-  "fetched_at": "2026-12-25T00:33:28+00:00"
+  "fetched_at": "2026-12-25T11:56:10+00:00"
  }
 }
