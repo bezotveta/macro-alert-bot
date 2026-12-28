@@ -112,6 +112,14 @@
     "previous": "0.9%"
    },
    {
+    "title": "President Trump Speaks",
+    "country": "USD",
+    "date": "2026-12-28T09:30:00-05:00",
+    "impact": "Medium",
+    "forecast": "",
+    "previous": ""
+   },
+   {
     "title": "HPI m/m",
     "country": "USD",
     "date": "2026-12-29T09:00:00-05:00",
@@ -336,6 +344,6 @@
     "previous": ""
    }
   ],
-  "fetched_at": "2026-12-28T05:23:09+00:00"
+  "fetched_at": "2026-12-28T16:54:11+00:00"
  }
 }
